@@ -1,0 +1,19 @@
+| Parameter | Specification |
+|---|---|
+| **Input voltage** | 20.4–27.6 VDC (24 V ±15%) |
+| **Nominal input** | 24 VDC |
+| **Output voltage** | 53 VDC |
+| **Output current** | 4.8 A continuous |
+| **Output power** | 240 W |
+| **Topology** | Isolated DC/DC converter |
+| **Isolation voltage** | ≥1,500 VAC, or according to applicable Ethernet/PoE isolation requirements, no safety isolation required |
+| **Output ripple** | <50 mVpp |
+| **Load transient response** | ≤2% of VOUT (≤960 mV deviation) |
+| **Efficiency** | ≥94% target |
+| **Switching frequency** | TBD based on topology/design |
+| **Input protection** | UVLO, OVP/overcurrent protection recommended |
+| **Output protection** | OVP, OCP/short-circuit protection recommended |
+| **Operating Ambient temperature** | max. +60C |
+| **Cooling** | Natural convection, unless thermal analysis requires otherwise |
+| **Application** | Supply for 4-port Ethernet PoE++ controller |
+| **PoE controller** | External / not part of this design |

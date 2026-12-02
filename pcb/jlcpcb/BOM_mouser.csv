@@ -1,0 +1,7 @@
+Project,Description,Mouser Part Number,Quantity,Customer Part Number
+48V_Supply2,"Coilcraft PL300-103L planar transformer (T1, used in reverse)",994-PL300-103L,5,T1
+48V_Supply2,Coilcraft SER2918H-333KL 33 uH output choke (L3),994-SER2918H-333KL,5,L3
+48V_Supply2,TI LM5046SQ/NOPB PSFB controller (U1) - backup if JLC stock is short,926-LM5046SQ/NOPB,5,U1
+48V_Supply2,"Infineon BSC074N15NS5 150 V SR FET (Q5-Q8) - backup, PN inferred, verify",726-BSC074N15NS5ATMA (inferred),20,Q5-Q8
+48V_Supply2,AMASS XT60PW-M input connector (J1) - or LCSC C98732,search: XT60PW-M,5,J1
+48V_Supply2,AMASS XT30PW-F output connector (J2) - or LCSC C2913282,search: XT30PW-F,5,J2

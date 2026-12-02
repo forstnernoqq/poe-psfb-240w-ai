@@ -1,0 +1,219 @@
+[
+{
+"rip": [
+"/PSFB controller, full bridge, T1, current sense/LO2",
+"SR1",
+"/PSFB controller, full bridge, T1, current sense/VCC"
+],
+"ripwin": [
+122.3,
+140.2,
+124.0,
+144.0
+]
+},
+{
+"net": "/PSFB controller, full bridge, T1, current sense/LO1",
+"a": [
+"U1",
+"19"
+],
+"b": [
+"R18",
+"1"
+],
+"w": 0.15,
+"win": [
+117,
+132,
+132,
+148
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"net": "SR1",
+"a": [
+"U1",
+"20"
+],
+"b": "net",
+"w": 0.15,
+"win": [
+117,
+132,
+134,
+148
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"net": "/PSFB controller, full bridge, T1, current sense/VCC",
+"a": [
+"U1",
+"17"
+],
+"b": "net",
+"w": 0.2,
+"win": [
+117,
+134,
+132,
+150
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"net": "/PSFB controller, full bridge, T1, current sense/LO2",
+"a": [
+"U1",
+"16"
+],
+"b": "net",
+"w": 0.15,
+"win": [
+117,
+136,
+132,
+152
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"rip": [
+"Net-(U1-UVLO)"
+],
+"ripwin": [
+119.6,
+138.0,
+120.5,
+139.7
+]
+},
+{
+"net": "Net-(U1-VIN)",
+"a": [
+"U1",
+"24"
+],
+"b": "net",
+"w": 0.15,
+"win": [
+114,
+130,
+130,
+144
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"net": "Net-(U1-UVLO)",
+"a": [
+"U1",
+"25"
+],
+"b": "net",
+"w": 0.15,
+"win": [
+112,
+130,
+130,
+144
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"rip": [
+"/PSFB controller, full bridge, T1, current sense/RAMP"
+],
+"ripwin": [
+117.5,
+138.2,
+119.3,
+139.7
+]
+},
+{
+"net": "Net-(U1-CS)",
+"a": [
+"U1",
+"28"
+],
+"b": "net",
+"w": 0.15,
+"win": [
+112,
+132,
+126,
+146
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"net": "/PSFB controller, full bridge, T1, current sense/RAMP",
+"a": [
+"U1",
+"27"
+],
+"b": "net",
+"w": 0.15,
+"win": [
+112,
+132,
+126,
+146
+],
+"layers": [
+"F",
+"In2",
+"B"
+]
+},
+{
+"net": "PGND",
+"a": [
+"R10",
+"2"
+],
+"b": "via",
+"w": 0.3,
+"win": [
+116,
+130,
+130,
+140
+],
+"layers": [
+"F",
+"B"
+]
+}
+]

@@ -1,0 +1,212 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f44e14ce-8248-49c3-b2e8-fe0cb2d57c8a")
+	(paper "A4")
+	(title_block
+		(title "48V_Supply2 - isolated 24 V to 53 V / 240 W PSFB")
+		(date "2026-11-30")
+		(rev "A (draft 1)")
+		(comment 1 "LM5046 PSFB, PL300-103L, sync. rectifier, TL431 + opto")
+	)
+	(lib_symbols)
+	(text "48V_Supply2: isolated 24 V (20-32 V) -> 53 V / 4.8 A (240 W) phase-shifted full bridge, LM5046, 208 kHz/leg,\nCoilcraft PL300-103L planar transformer used in reverse (2:7), full-bridge synchronous rectifier (4 x 150 V),\npeak-current mode via 1:100 CT, CJ431 + LTV-217 feedback. Plan: ../PLAN.md, values: ../calc/CALCULATIONS.md"
+		(exclude_from_sim no)
+		(at 30.48 15.24 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "54de7f5b-8164-4fa2-801c-2880585881a1")
+	)
+	(text "Sheets: 2 input + primary 12 V bias | 3 LM5046, bridge, T1, CT | 4 SR + drivers, clamp, output filter, secondary 12 V bias | 5 feedback, output OVP, Y caps, holes.\nInter-sheet nets: global labels (SR1, SR2, SEC_A, SEC_B) and power symbols (VIN, VCC12, REF5, PGND | VO1, VOUT, VB12, SGND).\nPGND and SGND are separate nets: only T1, U5, U6 (UCC21222), U8, U9 (opto) and C63, C64 (Y caps) cross the barrier.\nFields: LCSC, MPN, JLC_Class (B/P/E/hand), Mouser. Assembly = hand -> excluded from BOM/CPL (T1, L3, J1, J2: consigned or hand-soldered)."
+		(exclude_from_sim no)
+		(at 30.48 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "26b27e38-df0c-4b6f-a07f-7fcb897b2090")
+	)
+	(sheet
+		(at 30.48 50.8)
+		(size 91.44 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5450aac9-0f1b-53e6-a45c-4002d9e11087")
+		(property "Sheetname" "Input protection, bulk capacitors, primary 12 V bias"
+			(at 30.48 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "input.kicad_sch"
+			(at 30.48 86.9596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/f44e14ce-8248-49c3-b2e8-fe0cb2d57c8a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 50.8)
+		(size 91.44 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "bdf9516b-d632-5cbc-84b6-c52bfb612cda")
+		(property "Sheetname" "PSFB controller, full bridge, T1, current sense"
+			(at 152.4 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "bridge.kicad_sch"
+			(at 152.4 86.9596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/f44e14ce-8248-49c3-b2e8-fe0cb2d57c8a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 116.84)
+		(size 91.44 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fd28f288-e530-5432-8689-d6e45541ff80")
+		(property "Sheetname" "Synchronous rectifier, output filter, secondary 12 V bias"
+			(at 30.48 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "secondary.kicad_sch"
+			(at 30.48 152.9996 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/f44e14ce-8248-49c3-b2e8-fe0cb2d57c8a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 116.84)
+		(size 91.44 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d9ad7da0-edb7-5c96-be17-4d640b69bdd4")
+		(property "Sheetname" "Feedback, output OVP, barrier parts, mechanics"
+			(at 152.4 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "feedback.kicad_sch"
+			(at 152.4 152.9996 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/f44e14ce-8248-49c3-b2e8-fe0cb2d57c8a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

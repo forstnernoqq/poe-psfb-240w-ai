@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "pcb")(type "KiCad")(uri "${KIPRJMOD}/pcb.kicad_sym")(options "")(descr "48V_Supply2 project symbols (LM5046, PL300 reverse, PA1005, UCC21222, LM74700, TDSON-8 FET, LTV-217 split, CJ431, power symbols)"))
+	(lib (name "WRT_passives")(type "KiCad")(uri "${KIPRJMOD}/WRT_passives.kicad_sym")(options "")(descr "Compact R / C symbols with package, tolerance and dielectric"))
+)

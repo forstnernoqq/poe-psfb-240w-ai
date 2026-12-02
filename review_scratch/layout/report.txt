@@ -1,0 +1,540 @@
+copper layers 4  outline 114.10 x 80.10 mm at (99.95,99.95)
+  stackup F.Cu copper 70.0 um
+  stackup In1.Cu copper 35.0 um
+  stackup In2.Cu copper 35.0 um
+  stackup B.Cu copper 70.0 um
+
+== footprints: ref value fpid x y rot side dnp in_pos in_bom
+C1     100u 50V                 Capacitor_SMD:CP_Elec_10x10.5                            106.00  128.00 r -90 F dnp=0 pos=1 bom=1
+C10    10u 50V                  Capacitor_SMD:C_1210_3225Metric                          114.30  154.40 r -90 F dnp=0 pos=1 bom=1
+C11    10u 50V                  Capacitor_SMD:C_1210_3225Metric                          111.00  154.40 r -90 F dnp=0 pos=1 bom=1
+C12    100n 100V                Capacitor_SMD:C_0603_1608Metric                          126.40  120.40 r  90 F dnp=0 pos=1 bom=1
+C13    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          109.00  163.60 r   0 F dnp=0 pos=1 bom=1
+C14    10n                      Capacitor_SMD:C_0603_1608Metric                          121.40  165.40 r   0 F dnp=0 pos=1 bom=1
+C15    3.3n                     Capacitor_SMD:C_0603_1608Metric                          121.40  174.40 r   0 F dnp=0 pos=1 bom=1
+C16    100n                     Capacitor_SMD:C_0603_1608Metric                          125.80  174.40 r   0 F dnp=0 pos=1 bom=1
+C17    10u 25V                  Capacitor_SMD:C_0805_2012Metric                          131.80  172.40 r  90 F dnp=0 pos=1 bom=1
+C18    1u                       Capacitor_SMD:C_0603_1608Metric                          116.00  174.60 r   0 F dnp=0 pos=1 bom=1
+C19    100n 100V                Capacitor_SMD:C_0603_1608Metric                          125.30  135.60 r  90 F dnp=0 pos=1 bom=1
+C2     100u 50V                 Capacitor_SMD:CP_Elec_10x10.5                            106.00  142.80 r -90 F dnp=0 pos=1 bom=1
+C20    470p                     Capacitor_SMD:C_0603_1608Metric                          115.40  138.00 r -90 F dnp=0 pos=1 bom=1
+C21    1u                       Capacitor_SMD:C_0603_1608Metric                          114.10  150.00 r   0 F dnp=0 pos=1 bom=1
+C22    22n                      Capacitor_SMD:C_0603_1608Metric                          114.10  146.40 r   0 F dnp=0 pos=1 bom=1
+C23    100n                     Capacitor_SMD:C_0603_1608Metric                          114.10  148.20 r   0 F dnp=0 pos=1 bom=1
+C24    100n                     Capacitor_SMD:C_0603_1608Metric                          117.40  146.80 r  90 F dnp=0 pos=1 bom=1
+C25    1u                       Capacitor_SMD:C_0603_1608Metric                          124.40  140.30 r  90 F dnp=0 pos=1 bom=1
+C26    1u                       Capacitor_SMD:C_0603_1608Metric                          124.40  143.40 r -90 F dnp=0 pos=1 bom=1
+C27    1u                       Capacitor_SMD:C_0603_1608Metric                          140.60  121.60 r -90 F dnp=0 pos=1 bom=1
+C28    1u                       Capacitor_SMD:C_0603_1608Metric                          132.60  153.40 r  90 F dnp=0 pos=1 bom=1
+C3     100n                     Capacitor_SMD:C_0603_1608Metric                          112.60  120.60 r  90 F dnp=0 pos=1 bom=1
+C32    100n                     Capacitor_SMD:C_0603_1608Metric                          151.40  160.60 r   0 F dnp=0 pos=1 bom=1
+C33    1u                       Capacitor_SMD:C_0603_1608Metric                          151.40  162.40 r   0 F dnp=0 pos=1 bom=1
+C34    1u                       Capacitor_SMD:C_0603_1608Metric                          166.00  158.60 r  90 F dnp=0 pos=1 bom=1
+C35    1u                       Capacitor_SMD:C_0603_1608Metric                          166.00  163.80 r  90 F dnp=0 pos=1 bom=1
+C36    100n                     Capacitor_SMD:C_0603_1608Metric                          151.40  118.60 r   0 F dnp=0 pos=1 bom=1
+C37    1u                       Capacitor_SMD:C_0603_1608Metric                          151.40  120.40 r   0 F dnp=0 pos=1 bom=1
+C38    1u                       Capacitor_SMD:C_0603_1608Metric                          165.40  115.40 r  90 F dnp=0 pos=1 bom=1
+C39    1u                       Capacitor_SMD:C_0603_1608Metric                          165.40  121.20 r  90 F dnp=0 pos=1 bom=1
+C4     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          128.40  130.50 r -90 F dnp=0 pos=1 bom=1
+C40    100p 500V                Capacitor_SMD:C_0805_2012Metric                          179.40  161.00 r   0 F dnp=1 pos=1 bom=1
+C41    100p 500V                Capacitor_SMD:C_0805_2012Metric                          179.00  119.20 r   0 F dnp=1 pos=1 bom=1
+C42    100n 250V                Capacitor_SMD:C_1206_3216Metric                          187.40  135.80 r  90 F dnp=0 pos=1 bom=1
+C43    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          191.90  146.60 r   0 F dnp=0 pos=1 bom=1
+C44    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          196.80  146.60 r   0 F dnp=0 pos=1 bom=1
+C45    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          201.70  146.60 r   0 F dnp=0 pos=1 bom=1
+C46    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          191.90  150.00 r   0 F dnp=0 pos=1 bom=1
+C47    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          196.80  150.00 r   0 F dnp=0 pos=1 bom=1
+C48    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          201.70  150.00 r   0 F dnp=0 pos=1 bom=1
+C49    100u 80V                 Capacitor_SMD:CP_Elec_10x10                              195.40  138.60 r -90 F dnp=0 pos=1 bom=1
+C5     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          125.10  130.50 r -90 F dnp=0 pos=1 bom=1
+C50    100u 80V                 Capacitor_SMD:CP_Elec_10x10                              206.40  138.00 r -90 F dnp=0 pos=1 bom=1
+C51    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          201.50  169.30 r -90 F dnp=0 pos=1 bom=1
+C52    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          204.80  169.30 r -90 F dnp=0 pos=1 bom=1
+C53    100u 80V                 Capacitor_SMD:CP_Elec_10x10                              193.00  173.50 r   0 F dnp=0 pos=1 bom=1
+C54    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          172.80  102.60 r   0 F dnp=0 pos=1 bom=1
+C55    10n                      Capacitor_SMD:C_0603_1608Metric                          182.20  104.40 r   0 F dnp=0 pos=1 bom=1
+C56    3.3n                     Capacitor_SMD:C_0603_1608Metric                          176.40  115.20 r   0 F dnp=0 pos=1 bom=1
+C57    100n                     Capacitor_SMD:C_0603_1608Metric                          176.40  117.00 r   0 F dnp=0 pos=1 bom=1
+C58    10u 25V                  Capacitor_SMD:C_0805_2012Metric                          172.40  113.80 r  90 F dnp=0 pos=1 bom=1
+C59    1u                       Capacitor_SMD:C_0603_1608Metric                          181.80  111.00 r  90 F dnp=0 pos=1 bom=1
+C6     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          121.80  130.50 r -90 F dnp=0 pos=1 bom=1
+C60    10n                      Capacitor_SMD:C_0603_1608Metric                          165.00  171.20 r   0 F dnp=0 pos=1 bom=1
+C61    470p                     Capacitor_SMD:C_0603_1608Metric                          165.00  173.00 r   0 F dnp=0 pos=1 bom=1
+C62    1n                       Capacitor_SMD:C_0603_1608Metric                          181.80  172.20 r   0 F dnp=0 pos=1 bom=1
+C63    1n Y2                    pcb:C_1808_HV                                            157.00  103.60 r   0 F dnp=0 pos=1 bom=1
+C64    1n Y2                    pcb:C_1808_HV                                            157.00  107.60 r   0 F dnp=0 pos=1 bom=1
+C65    1u                       Capacitor_SMD:C_0603_1608Metric                          143.60  112.40 r  90 F dnp=0 pos=1 bom=1
+C66    1u                       Capacitor_SMD:C_0603_1608Metric                          147.40  114.20 r   0 F dnp=0 pos=1 bom=1
+C7     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          118.50  130.50 r -90 F dnp=0 pos=1 bom=1
+C8     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          120.90  154.40 r -90 F dnp=0 pos=1 bom=1
+C9     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          117.60  154.40 r -90 F dnp=0 pos=1 bom=1
+D1     SMCJ33CA                 Diode_SMD:D_SMC                                          126.00  112.00 r  90 F dnp=0 pos=1 bom=1
+D10    US1DW                    Diode_SMD:D_SOD-123F                                     187.40  131.20 r  90 F dnp=0 pos=1 bom=1
+D11    SMBJ58A                  Diode_SMD:D_SMB                                          209.60  176.00 r   0 F dnp=0 pos=1 bom=1
+D12    BZT52C30                 Diode_SMD:D_SOD-123                                      181.80  175.00 r   0 F dnp=0 pos=1 bom=1
+D3     BAT54WS                  Diode_SMD:D_SOD-323                                      127.00  139.90 r   0 F dnp=0 pos=1 bom=1
+D4     BAS21                    Package_TO_SOT_SMD:SOT-23                                133.40  121.40 r   0 F dnp=0 pos=1 bom=1
+D5     BAS21                    Package_TO_SOT_SMD:SOT-23                                120.20  147.80 r   0 F dnp=0 pos=1 bom=1
+D6     BAT54S                   Package_TO_SOT_SMD:SOT-23                                130.60  140.60 r  90 F dnp=0 pos=1 bom=1
+D7     BAT54S                   Package_TO_SOT_SMD:SOT-23                                130.60  144.60 r  90 F dnp=0 pos=1 bom=1
+D8     BAS21                    Package_TO_SOT_SMD:SOT-23                                163.20  155.80 r   0 F dnp=0 pos=1 bom=1
+D9     BAS21                    Package_TO_SOT_SMD:SOT-23                                163.00  112.00 r   0 F dnp=0 pos=1 bom=1
+F1     25A 125V                 pcb:Littelfuse_456_Nano2                                 120.00  110.50 r -90 F dnp=0 pos=1 bom=1
+H1     M3                       MountingHole:MountingHole_3.2mm_M3                       103.80  176.20 r   0 F dnp=0 pos=0 bom=0
+H2     M3                       MountingHole:MountingHole_3.2mm_M3                       210.40  147.80 r   0 F dnp=0 pos=0 bom=0
+H3     M3                       MountingHole:MountingHole_3.2mm_M3                       142.00  103.80 r   0 F dnp=0 pos=0 bom=0
+H4     M3                       MountingHole:MountingHole_3.2mm_M3                       166.00  103.80 r   0 F dnp=0 pos=0 bom=0
+J1     XT60PW-M                 Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal   113.00  113.00 r  90 F dnp=0 pos=0 bom=0
+J2     XT30PW-F                 Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal   203.20  157.00 r -90 F dnp=0 pos=0 bom=0
+L1     220u                     Inductor_SMD:L_Sunlord_SWPA4030S                         127.00  169.00 r   0 F dnp=0 pos=1 bom=1
+L3     33u                      pcb:Coilcraft_SER2918H                                   199.50  111.00 r   0 F dnp=0 pos=0 bom=0
+L4     0.56u                    pcb:Vishay_IHLP4040DZ_LowL                               195.40  158.10 r -90 F dnp=0 pos=1 bom=1
+L5     220u                     Inductor_SMD:L_Sunlord_SWPA4030S                         182.20  115.80 r   0 F dnp=0 pos=1 bom=1
+Q1     BSC016N06NS              Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              134.00  127.00 r 180 F dnp=0 pos=1 bom=1
+Q2     BSC016N06NS              Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              134.00  134.00 r   0 F dnp=0 pos=1 bom=1
+Q3     BSC016N06NS              Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              128.00  150.00 r 180 F dnp=0 pos=1 bom=1
+Q4     BSC016N06NS              Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              128.00  157.00 r   0 F dnp=0 pos=1 bom=1
+Q5     BSC074N15NS5             Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              178.00  146.00 r   0 F dnp=0 pos=1 bom=1
+Q6     BSC074N15NS5             Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              178.00  153.00 r 180 F dnp=0 pos=1 bom=1
+Q7     BSC074N15NS5             Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              178.00  134.00 r   0 F dnp=0 pos=1 bom=1
+Q8     BSC074N15NS5             Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              178.00  127.00 r 180 F dnp=0 pos=1 bom=1
+Q9     BSC016N06NS              Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              121.00  121.00 r -90 F dnp=0 pos=1 bom=1
+R1     100k                     Resistor_SMD:R_0603_1608Metric                           109.00  166.40 r   0 F dnp=0 pos=1 bom=1
+R10    1.8k                     Resistor_SMD:R_0603_1608Metric                           114.40  134.40 r 180 F dnp=0 pos=1 bom=1
+R11    1k                       Resistor_SMD:R_0603_1608Metric                           124.20  137.90 r   0 F dnp=0 pos=1 bom=1
+R12    2.7k                     Resistor_SMD:R_0603_1608Metric                           117.70  137.40 r 180 F dnp=0 pos=1 bom=1
+R13    100                      Resistor_SMD:R_0603_1608Metric                           113.10  137.20 r   0 F dnp=0 pos=1 bom=1
+R14    24k                      Resistor_SMD:R_0603_1608Metric                           114.10  140.60 r   0 F dnp=0 pos=1 bom=1
+R15    33k                      Resistor_SMD:R_0603_1608Metric                           114.10  142.40 r   0 F dnp=0 pos=1 bom=1
+R16    20k                      Resistor_SMD:R_0603_1608Metric                           114.10  144.20 r   0 F dnp=0 pos=1 bom=1
+R17    1                        Resistor_SMD:R_0603_1608Metric                           137.40  123.00 r   0 F dnp=0 pos=1 bom=1
+R18    1                        Resistor_SMD:R_0603_1608Metric                           127.30  138.00 r   0 F dnp=0 pos=1 bom=1
+R19    10k                      Resistor_SMD:R_0603_1608Metric                           139.60  126.40 r -90 F dnp=0 pos=1 bom=1
+R2     10k                      Resistor_SMD:R_0603_1608Metric                           109.00  168.30 r   0 F dnp=0 pos=1 bom=1
+R20    10k                      Resistor_SMD:R_0603_1608Metric                           127.60  135.60 r  90 F dnp=0 pos=1 bom=1
+R21    1                        Resistor_SMD:R_0603_1608Metric                           123.70  146.30 r   0 F dnp=0 pos=1 bom=1
+R22    1                        Resistor_SMD:R_0603_1608Metric                           122.40  158.80 r   0 F dnp=0 pos=1 bom=1
+R23    10k                      Resistor_SMD:R_0603_1608Metric                           126.90  146.30 r   0 F dnp=0 pos=1 bom=1
+R24    10k                      Resistor_SMD:R_0603_1608Metric                           122.40  160.60 r   0 F dnp=0 pos=1 bom=1
+R25    2.7                      Resistor_SMD:R_0805_2012Metric                           127.00  143.40 r  90 F dnp=0 pos=1 bom=1
+R26    47                       Resistor_SMD:R_0603_1608Metric                           151.40  156.80 r   0 F dnp=0 pos=1 bom=1
+R27    47                       Resistor_SMD:R_0603_1608Metric                           151.40  158.60 r   0 F dnp=0 pos=1 bom=1
+R28    2.2                      Resistor_SMD:R_0603_1608Metric                           163.00  161.00 r   0 F dnp=0 pos=1 bom=1
+R29    2.2                      Resistor_SMD:R_0603_1608Metric                           163.00  166.20 r   0 F dnp=0 pos=1 bom=1
+R3     330k                     Resistor_SMD:R_0603_1608Metric                           109.00  170.20 r   0 F dnp=0 pos=1 bom=1
+R30    47                       Resistor_SMD:R_0603_1608Metric                           151.40  114.80 r   0 F dnp=0 pos=1 bom=1
+R31    47                       Resistor_SMD:R_0603_1608Metric                           151.40  116.60 r   0 F dnp=0 pos=1 bom=1
+R32    2.2                      Resistor_SMD:R_0603_1608Metric                           163.00  118.00 r   0 F dnp=0 pos=1 bom=1
+R33    2.2                      Resistor_SMD:R_0603_1608Metric                           163.00  123.80 r   0 F dnp=0 pos=1 bom=1
+R34    10k                      Resistor_SMD:R_0603_1608Metric                           173.40  149.40 r  90 F dnp=0 pos=1 bom=1
+R35    10k                      Resistor_SMD:R_0603_1608Metric                           183.80  157.60 r  90 F dnp=0 pos=1 bom=1
+R36    10                       Resistor_SMD:R_0805_2012Metric                           179.40  158.60 r   0 F dnp=1 pos=1 bom=1
+R37    10k                      Resistor_SMD:R_0603_1608Metric                           173.40  137.60 r  90 F dnp=0 pos=1 bom=1
+R38    10k                      Resistor_SMD:R_0603_1608Metric                           183.00  120.40 r  90 F dnp=0 pos=1 bom=1
+R39    10                       Resistor_SMD:R_0805_2012Metric                           179.40  121.60 r   0 F dnp=1 pos=1 bom=1
+R4     100k                     Resistor_SMD:R_0603_1608Metric                           121.40  172.60 r   0 F dnp=0 pos=1 bom=1
+R40    1k 2W                    Resistor_SMD:R_2512_6332Metric                           187.40  142.20 r  90 F dnp=0 pos=1 bom=1
+R41    1k 2W                    Resistor_SMD:R_2512_6332Metric                           187.40  150.00 r  90 F dnp=0 pos=1 bom=1
+R42    100k                     Resistor_SMD:R_0603_1608Metric                           171.20  105.60 r   0 F dnp=0 pos=1 bom=1
+R43    6.2k                     Resistor_SMD:R_0603_1608Metric                           170.60  107.50 r   0 F dnp=0 pos=1 bom=1
+R44    330k                     Resistor_SMD:R_0603_1608Metric                           170.60  109.40 r   0 F dnp=0 pos=1 bom=1
+R45    150k                     Resistor_SMD:R_0603_1608Metric                           176.40  113.40 r   0 F dnp=0 pos=1 bom=1
+R46    82k                      Resistor_SMD:R_0603_1608Metric                           170.40  112.00 r  90 F dnp=0 pos=1 bom=1
+R47    9.1k                     Resistor_SMD:R_0603_1608Metric                           170.40  115.40 r  90 F dnp=0 pos=1 bom=1
+R48    100k                     Resistor_SMD:R_0603_1608Metric                           172.80  168.40 r   0 F dnp=0 pos=1 bom=1
+R49    1k                       Resistor_SMD:R_0603_1608Metric                           172.80  170.30 r   0 F dnp=0 pos=1 bom=1
+R5     82k                      Resistor_SMD:R_0603_1608Metric                           131.60  167.00 r  90 F dnp=0 pos=1 bom=1
+R50    4.99k                    Resistor_SMD:R_0603_1608Metric                           172.80  172.20 r   0 F dnp=0 pos=1 bom=1
+R51    33k                      Resistor_SMD:R_0603_1608Metric                           165.00  169.40 r   0 F dnp=0 pos=1 bom=1
+R52    680                      Resistor_SMD:R_0603_1608Metric                           165.00  174.80 r   0 F dnp=0 pos=1 bom=1
+R53    1k                       Resistor_SMD:R_0603_1608Metric                           169.00  175.40 r   0 F dnp=0 pos=1 bom=1
+R54    220k                     Resistor_SMD:R_0603_1608Metric                           181.80  168.40 r   0 F dnp=0 pos=1 bom=1
+R55    10k                      Resistor_SMD:R_0603_1608Metric                           181.80  170.30 r   0 F dnp=0 pos=1 bom=1
+R56    4.7k                     Resistor_SMD:R_0603_1608Metric                           177.00  175.40 r   0 F dnp=0 pos=1 bom=1
+R57    470                      Resistor_SMD:R_0603_1608Metric                           151.40  165.20 r   0 F dnp=0 pos=1 bom=1
+R58    1k 2W                    Resistor_SMD:R_2512_6332Metric                           187.40  157.80 r  90 F dnp=0 pos=1 bom=1
+R6     9.1k                     Resistor_SMD:R_0603_1608Metric                           133.60  167.00 r  90 F dnp=0 pos=1 bom=1
+R7     10                       Resistor_SMD:R_0603_1608Metric                           123.40  135.60 r -90 F dnp=0 pos=1 bom=1
+R8     47k                      Resistor_SMD:R_0603_1608Metric                           120.60  134.40 r 180 F dnp=0 pos=1 bom=1
+R9     1.8k                     Resistor_SMD:R_0603_1608Metric                           117.50  134.40 r 180 F dnp=0 pos=1 bom=1
+T1     PL300-103L               pcb:Coilcraft_PL300                                      157.00  140.00 r 180 F dnp=0 pos=0 bom=0
+T2     PA1005.100NLT            pcb:Pulse_PA1005                                         137.20  146.00 r 180 F dnp=0 pos=1 bom=1
+U1     LM5046SQ                 Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.1x3.1mm      120.00  142.00 r   0 F dnp=0 pos=1 bom=1
+U10    TL432BQ                  Package_TO_SOT_SMD:SOT-23                                169.00  170.60 r  90 F dnp=0 pos=1 bom=1
+U11    TL432BQ                  Package_TO_SOT_SMD:SOT-23                                178.00  170.60 r  90 F dnp=0 pos=1 bom=1
+U12    HT7550-1                 Package_TO_SOT_SMD:SOT-89-3                              147.40  110.00 r   0 F dnp=0 pos=1 bom=1
+U2     LM74700QDBVRQ1           Package_TO_SOT_SMD:SOT-23-6                              115.50  120.50 r   0 F dnp=0 pos=1 bom=1
+U3     LM5019MR                 Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm     116.00  169.00 r   0 F dnp=0 pos=1 bom=1
+U5     UCC21222D                Package_SO:SOIC-16_3.9x9.9mm_P1.27mm                     157.00  161.00 r   0 F dnp=0 pos=1 bom=1
+U6     UCC21222D                Package_SO:SOIC-16_3.9x9.9mm_P1.27mm                     157.00  119.00 r   0 F dnp=0 pos=1 bom=1
+U7     LM5019MR                 Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm     176.60  107.80 r   0 F dnp=0 pos=1 bom=1
+U8     LTV-217-B                Package_SO:SOP-4_4.4x2.6mm_P1.27mm                       157.00  169.40 r 180 F dnp=0 pos=1 bom=1
+U9     LTV-217-B                Package_SO:SOP-4_4.4x2.6mm_P1.27mm                       157.00  173.80 r 180 F dnp=0 pos=1 bom=1
+
+== pads: ref | num:net@(x,y)  (paste-only pads skipped)
+C1 1:VIN@(106.00,123.80) | 2:PGND@(106.00,132.20)
+C10 1:VIN@(114.30,152.93) | 2:PGND@(114.30,155.88)
+C11 1:VIN@(111.00,152.93) | 2:PGND@(111.00,155.88)
+C12 1:VIN@(126.40,121.17) | 2:PGND@(126.40,119.62)
+C13 1:VIN@(107.53,163.60) | 2:PGND@(110.47,163.60)
+C14 1:Net-(U3-BST)@(120.62,165.40) | 2:/Input protection, bulk capacitors, primary 12 V bias/U3_SW@(122.17,165.40)
+C15 1:Net-(C15-Pad1)@(120.62,174.40) | 2:VCC12@(122.17,174.40)
+C16 1:Net-(C15-Pad1)@(125.03,174.40) | 2:/Input protection, bulk capacitors, primary 12 V bias/U3_FB@(126.58,174.40)
+C17 1:VCC12@(131.80,173.35) | 2:PGND@(131.80,171.45)
+C18 1:Net-(U3-VCC)@(115.22,174.60) | 2:PGND@(116.78,174.60)
+C19 1:Net-(U1-VIN)@(125.30,136.38) | 2:PGND@(125.30,134.82)
+C2 1:VIN@(106.00,138.60) | 2:PGND@(106.00,147.00)
+C20 1:Net-(U1-CS)@(115.40,137.22) | 2:PGND@(115.40,138.78)
+C21 1:REF5@(113.33,150.00) | 2:PGND@(114.88,150.00)
+C22 1:Net-(U1-RES)@(113.33,146.40) | 2:PGND@(114.88,146.40)
+C23 1:Net-(U1-SS)@(113.33,148.20) | 2:PGND@(114.88,148.20)
+C24 1:Net-(U1-SSSR)@(117.40,147.57) | 2:PGND@(117.40,146.03)
+C25 1:/PSFB controller, full bridge, T1, current sense/VCC@(124.40,141.07) | 2:PGND@(124.40,139.53)
+C26 1:/PSFB controller, full bridge, T1, current sense/VCC@(124.40,142.62) | 2:PGND@(124.40,144.18)
+C27 1:/PSFB controller, full bridge, T1, current sense/BST1@(140.60,120.83) | 2:/PSFB controller, full bridge, T1, current sense/HS1@(140.60,122.38)
+C28 1:/PSFB controller, full bridge, T1, current sense/BST2@(132.60,154.18) | 2:/PSFB controller, full bridge, T1, current sense/HS2@(132.60,152.62)
+C3 1:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(112.60,121.38) | 2:Net-(U2-VCAP)@(112.60,119.83)
+C32 1:V5P@(150.62,160.60) | 2:PGND@(152.18,160.60)
+C33 1:V5P@(150.62,162.40) | 2:PGND@(152.18,162.40)
+C34 1:Net-(D8-K)@(166.00,159.38) | 2:SEC_A@(166.00,157.82)
+C35 1:VB12@(166.00,164.57) | 2:SGND@(166.00,163.03)
+C36 1:V5P@(150.62,118.60) | 2:PGND@(152.18,118.60)
+C37 1:V5P@(150.62,120.40) | 2:PGND@(152.18,120.40)
+C38 1:Net-(D9-K)@(165.40,116.17) | 2:SEC_B@(165.40,114.62)
+C39 1:VB12@(165.40,121.97) | 2:SGND@(165.40,120.42)
+C4 1:VIN@(128.40,129.03) | 2:PGND@(128.40,131.97)
+C40 1:/Synchronous rectifier, output filter, secondary 12 V bias/SNB_A@(178.45,161.00) | 2:SGND@(180.35,161.00)
+C41 1:/Synchronous rectifier, output filter, secondary 12 V bias/SNB_B@(178.05,119.20) | 2:SGND@(179.95,119.20)
+C42 1:/Synchronous rectifier, output filter, secondary 12 V bias/CLMP@(187.40,137.28) | 2:SGND@(187.40,134.32)
+C43 1:VO1@(190.43,146.60) | 2:SGND@(193.38,146.60)
+C44 1:VO1@(195.32,146.60) | 2:SGND@(198.28,146.60)
+C45 1:VO1@(200.22,146.60) | 2:SGND@(203.18,146.60)
+C46 1:VO1@(190.43,150.00) | 2:SGND@(193.38,150.00)
+C47 1:VO1@(195.32,150.00) | 2:SGND@(198.28,150.00)
+C48 1:VO1@(200.22,150.00) | 2:SGND@(203.18,150.00)
+C49 1:VO1@(195.40,134.60) | 2:SGND@(195.40,142.60)
+C5 1:VIN@(125.10,129.03) | 2:PGND@(125.10,131.97)
+C50 1:VO1@(206.40,134.00) | 2:SGND@(206.40,142.00)
+C51 1:VOUT@(201.50,167.82) | 2:SGND@(201.50,170.78)
+C52 1:VOUT@(204.80,167.82) | 2:SGND@(204.80,170.78)
+C53 1:VOUT@(189.00,173.50) | 2:SGND@(197.00,173.50)
+C54 1:VO1@(171.32,102.60) | 2:SGND@(174.28,102.60)
+C55 1:Net-(U7-BST)@(181.43,104.40) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/U7_SW@(182.97,104.40)
+C56 1:Net-(C56-Pad1)@(175.62,115.20) | 2:VB12@(177.18,115.20)
+C57 1:Net-(C56-Pad1)@(175.62,117.00) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/U7_FB@(177.18,117.00)
+C58 1:VB12@(172.40,114.75) | 2:SGND@(172.40,112.85)
+C59 1:Net-(U7-VCC)@(181.80,111.78) | 2:SGND@(181.80,110.22)
+C6 1:VIN@(121.80,129.03) | 2:PGND@(121.80,131.97)
+C60 1:Net-(C60-Pad1)@(164.22,171.20) | 2:Net-(U10-K)@(165.78,171.20)
+C61 1:Net-(U10-REF)@(164.22,173.00) | 2:Net-(U10-K)@(165.78,173.00)
+C62 1:Net-(U11-REF)@(181.03,172.20) | 2:SGND@(182.57,172.20)
+C63 1:PGND@(154.75,103.60) | 2:SGND@(159.25,103.60)
+C64 1:PGND@(154.75,107.60) | 2:SGND@(159.25,107.60)
+C65 1:VCC12@(143.60,113.17) | 2:PGND@(143.60,111.62)
+C66 1:V5P@(146.62,114.20) | 2:PGND@(148.18,114.20)
+C7 1:VIN@(118.50,129.03) | 2:PGND@(118.50,131.97)
+C8 1:VIN@(120.90,152.93) | 2:PGND@(120.90,155.88)
+C9 1:VIN@(117.60,152.93) | 2:PGND@(117.60,155.88)
+D1 1:PGND@(126.00,115.40) | 2:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(126.00,108.60)
+D10 1:/Synchronous rectifier, output filter, secondary 12 V bias/CLMP@(187.40,132.60) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(187.40,129.80)
+D11 1:VOUT@(207.45,176.00) | 2:SGND@(211.75,176.00)
+D12 1:Net-(D12-K)@(180.15,175.00) | 2:Net-(D12-A)@(183.45,175.00)
+D3 1:/PSFB controller, full bridge, T1, current sense/VCC@(125.95,139.90) | 2:VCC12@(128.05,139.90)
+D4 1:/PSFB controller, full bridge, T1, current sense/VCC@(132.46,120.45) | 2:unconnected-(D4-NC-Pad2)@(132.46,122.35) | 3:/PSFB controller, full bridge, T1, current sense/BST1@(134.34,121.40)
+D5 1:/PSFB controller, full bridge, T1, current sense/VCC@(119.26,146.85) | 2:unconnected-(D5-NC-Pad2)@(119.26,148.75) | 3:/PSFB controller, full bridge, T1, current sense/BST2@(121.14,147.80)
+D6 1:PGND@(129.65,141.54) | 2:/PSFB controller, full bridge, T1, current sense/CS_RAW@(131.55,141.54) | 3:Net-(D6-common)@(130.60,139.66)
+D7 1:PGND@(129.65,145.54) | 2:/PSFB controller, full bridge, T1, current sense/CS_RAW@(131.55,145.54) | 3:Net-(D7-common)@(130.60,143.66)
+D8 1:VB12@(162.26,154.85) | 2:unconnected-(D8-NC-Pad2)@(162.26,156.75) | 3:Net-(D8-K)@(164.14,155.80)
+D9 1:VB12@(162.06,111.05) | 2:unconnected-(D9-NC-Pad2)@(162.06,112.95) | 3:Net-(D9-K)@(163.94,112.00)
+F1 1:/Input protection, bulk capacitors, primary 12 V bias/VIN_RAW@(120.00,105.83) | 2:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(120.00,115.17)
+H1 
+H2 
+H3 
+H4 
+J1 :@(107.00,116.15) | :@(107.00,102.65) | 1:PGND@(113.00,113.00) | 2:/Input protection, bulk capacitors, primary 12 V bias/VIN_RAW@(113.00,105.80)
+J2 :@(208.20,154.00) | :@(208.20,165.00) | 1:SGND@(203.20,157.00) | 2:VOUT@(203.20,162.00)
+L1 1:/Input protection, bulk capacitors, primary 12 V bias/U3_SW@(125.50,169.00) | 2:VCC12@(128.50,169.00)
+L3 1:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(194.42,125.36) | 2:VO1@(204.58,125.36) | 3:@(199.50,103.28)
+L4 1:VO1@(195.40,154.48) | 2:VOUT@(195.40,161.72)
+L5 1:/Synchronous rectifier, output filter, secondary 12 V bias/U7_SW@(180.70,115.80) | 2:VB12@(183.70,115.80)
+Q1 1:/PSFB controller, full bridge, T1, current sense/HS1@(136.82,128.91) | 2:/PSFB controller, full bridge, T1, current sense/HS1@(136.82,127.64) | 3:/PSFB controller, full bridge, T1, current sense/HS1@(136.82,126.36) | 4:Net-(Q1-G)@(136.82,125.09) | 5:VIN@(133.32,127.00) | 5:VIN@(131.07,129.00) | 5:VIN@(131.07,127.67) | 5:VIN@(131.07,126.33) | 5:VIN@(131.07,125.00)
+Q2 1:PGND@(131.18,132.09) | 2:PGND@(131.18,133.37) | 3:PGND@(131.18,134.63) | 4:Net-(Q2-G)@(131.18,135.91) | 5:/PSFB controller, full bridge, T1, current sense/HS1@(134.68,134.00) | 5:/PSFB controller, full bridge, T1, current sense/HS1@(136.93,132.00) | 5:/PSFB controller, full bridge, T1, current sense/HS1@(136.93,133.34) | 5:/PSFB controller, full bridge, T1, current sense/HS1@(136.93,134.66) | 5:/PSFB controller, full bridge, T1, current sense/HS1@(136.93,136.00)
+Q3 1:/PSFB controller, full bridge, T1, current sense/HS2@(130.82,151.91) | 2:/PSFB controller, full bridge, T1, current sense/HS2@(130.82,150.63) | 3:/PSFB controller, full bridge, T1, current sense/HS2@(130.82,149.37) | 4:Net-(Q3-G)@(130.82,148.09) | 5:VIN@(127.33,150.00) | 5:VIN@(125.08,152.00) | 5:VIN@(125.08,150.66) | 5:VIN@(125.08,149.34) | 5:VIN@(125.08,148.00)
+Q4 1:PGND@(125.17,155.09) | 2:PGND@(125.17,156.37) | 3:PGND@(125.17,157.63) | 4:Net-(Q4-G)@(125.17,158.91) | 5:/PSFB controller, full bridge, T1, current sense/HS2@(128.68,157.00) | 5:/PSFB controller, full bridge, T1, current sense/HS2@(130.93,155.00) | 5:/PSFB controller, full bridge, T1, current sense/HS2@(130.93,156.34) | 5:/PSFB controller, full bridge, T1, current sense/HS2@(130.93,157.66) | 5:/PSFB controller, full bridge, T1, current sense/HS2@(130.93,159.00)
+Q5 1:SEC_A@(175.18,144.09) | 2:SEC_A@(175.18,145.37) | 3:SEC_A@(175.18,146.63) | 4:/Synchronous rectifier, output filter, secondary 12 V bias/G5@(175.18,147.91) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(178.68,146.00) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,144.00) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,145.34) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,146.66) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,148.00)
+Q6 1:SGND@(180.82,154.91) | 2:SGND@(180.82,153.63) | 3:SGND@(180.82,152.37) | 4:/Synchronous rectifier, output filter, secondary 12 V bias/G6@(180.82,151.09) | 5:SEC_A@(177.32,153.00) | 5:SEC_A@(175.07,155.00) | 5:SEC_A@(175.07,153.66) | 5:SEC_A@(175.07,152.34) | 5:SEC_A@(175.07,151.00)
+Q7 1:SEC_B@(175.18,132.09) | 2:SEC_B@(175.18,133.37) | 3:SEC_B@(175.18,134.63) | 4:/Synchronous rectifier, output filter, secondary 12 V bias/G7@(175.18,135.91) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(178.68,134.00) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,132.00) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,133.34) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,134.66) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/VRECT@(180.93,136.00)
+Q8 1:SGND@(180.82,128.91) | 2:SGND@(180.82,127.64) | 3:SGND@(180.82,126.36) | 4:/Synchronous rectifier, output filter, secondary 12 V bias/G8@(180.82,125.09) | 5:SEC_B@(177.32,127.00) | 5:SEC_B@(175.07,129.00) | 5:SEC_B@(175.07,127.67) | 5:SEC_B@(175.07,126.33) | 5:SEC_B@(175.07,125.00)
+Q9 1:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(122.91,118.17) | 2:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(121.64,118.17) | 3:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(120.36,118.17) | 4:Net-(Q9-G)@(119.09,118.17) | 5:VIN@(121.00,121.67) | 5:VIN@(123.00,123.92) | 5:VIN@(121.67,123.92) | 5:VIN@(120.33,123.92) | 5:VIN@(119.00,123.92)
+R1 1:VIN@(108.17,166.40) | 2:Net-(U3-ULVO)@(109.83,166.40)
+R10 1:Net-(U1-OVP{slash}OTP)@(115.22,134.40) | 2:PGND@(113.58,134.40)
+R11 1:Net-(U9B-E)@(123.38,137.90) | 2:Net-(U1-OVP{slash}OTP)@(125.03,137.90)
+R12 1:/PSFB controller, full bridge, T1, current sense/RAMP@(118.53,137.40) | 2:Net-(U1-CS)@(116.88,137.40)
+R13 1:/PSFB controller, full bridge, T1, current sense/CS_RAW@(112.28,137.20) | 2:Net-(U1-CS)@(113.92,137.20)
+R14 1:Net-(U1-RT)@(113.28,140.60) | 2:PGND@(114.92,140.60)
+R15 1:Net-(U1-RD1)@(113.28,142.40) | 2:PGND@(114.92,142.40)
+R16 1:Net-(U1-RD2)@(113.28,144.20) | 2:PGND@(114.92,144.20)
+R17 1:/PSFB controller, full bridge, T1, current sense/HO1@(136.57,123.00) | 2:Net-(Q1-G)@(138.22,123.00)
+R18 1:/PSFB controller, full bridge, T1, current sense/LO1@(126.47,138.00) | 2:Net-(Q2-G)@(128.12,138.00)
+R19 1:Net-(Q1-G)@(139.60,125.58) | 2:/PSFB controller, full bridge, T1, current sense/HS1@(139.60,127.22)
+R2 1:Net-(U3-ULVO)@(108.17,168.30) | 2:PGND@(109.83,168.30)
+R20 1:Net-(Q2-G)@(127.60,136.43) | 2:PGND@(127.60,134.78)
+R21 1:/PSFB controller, full bridge, T1, current sense/HO2@(122.88,146.30) | 2:Net-(Q3-G)@(124.53,146.30)
+R22 1:/PSFB controller, full bridge, T1, current sense/LO2@(121.58,158.80) | 2:Net-(Q4-G)@(123.22,158.80)
+R23 1:Net-(Q3-G)@(126.08,146.30) | 2:/PSFB controller, full bridge, T1, current sense/HS2@(127.72,146.30)
+R24 1:Net-(Q4-G)@(121.58,160.60) | 2:PGND@(123.22,160.60)
+R25 1:/PSFB controller, full bridge, T1, current sense/CS_RAW@(127.00,144.31) | 2:PGND@(127.00,142.49)
+R26 1:SR1@(150.57,156.80) | 2:Net-(U5-INA)@(152.22,156.80)
+R27 1:SR2@(150.57,158.60) | 2:Net-(U5-INB)@(152.22,158.60)
+R28 1:Net-(U5-OUTA)@(162.18,161.00) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/G5@(163.82,161.00)
+R29 1:Net-(U5-OUTB)@(162.18,166.20) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/G6@(163.82,166.20)
+R3 1:VIN@(108.17,170.20) | 2:Net-(U3-RON)@(109.83,170.20)
+R30 1:SR2@(150.57,114.80) | 2:Net-(U6-INA)@(152.22,114.80)
+R31 1:SR1@(150.57,116.60) | 2:Net-(U6-INB)@(152.22,116.60)
+R32 1:Net-(U6-OUTA)@(162.18,118.00) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/G7@(163.82,118.00)
+R33 1:Net-(U6-OUTB)@(162.18,123.80) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/G8@(163.82,123.80)
+R34 1:/Synchronous rectifier, output filter, secondary 12 V bias/G5@(173.40,150.22) | 2:SEC_A@(173.40,148.57)
+R35 1:/Synchronous rectifier, output filter, secondary 12 V bias/G6@(183.80,158.43) | 2:SGND@(183.80,156.78)
+R36 1:SEC_A@(178.49,158.60) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/SNB_A@(180.31,158.60)
+R37 1:/Synchronous rectifier, output filter, secondary 12 V bias/G7@(173.40,138.43) | 2:SEC_B@(173.40,136.78)
+R38 1:/Synchronous rectifier, output filter, secondary 12 V bias/G8@(183.00,121.22) | 2:SGND@(183.00,119.58)
+R39 1:SEC_B@(178.49,121.60) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/SNB_B@(180.31,121.60)
+R4 1:Net-(C15-Pad1)@(120.58,172.60) | 2:/Input protection, bulk capacitors, primary 12 V bias/U3_SW@(122.22,172.60)
+R40 1:/Synchronous rectifier, output filter, secondary 12 V bias/CLMP@(187.40,145.16) | 2:Net-(R40-Pad2)@(187.40,139.24)
+R41 1:Net-(R40-Pad2)@(187.40,152.96) | 2:Net-(R41-Pad2)@(187.40,147.04)
+R42 1:VO1@(170.38,105.60) | 2:Net-(U7-ULVO)@(172.03,105.60)
+R43 1:Net-(U7-ULVO)@(169.78,107.50) | 2:SGND@(171.43,107.50)
+R44 1:VO1@(169.78,109.40) | 2:Net-(U7-RON)@(171.43,109.40)
+R45 1:Net-(C56-Pad1)@(175.57,113.40) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/U7_SW@(177.22,113.40)
+R46 1:VB12@(170.40,112.83) | 2:/Synchronous rectifier, output filter, secondary 12 V bias/U7_FB@(170.40,111.17)
+R47 1:/Synchronous rectifier, output filter, secondary 12 V bias/U7_FB@(170.40,116.22) | 2:SGND@(170.40,114.58)
+R48 1:VO1@(171.97,168.40) | 2:Net-(R48-Pad2)@(173.62,168.40)
+R49 1:Net-(R48-Pad2)@(171.97,170.30) | 2:Net-(U10-REF)@(173.62,170.30)
+R5 1:VCC12@(131.60,167.82) | 2:/Input protection, bulk capacitors, primary 12 V bias/U3_FB@(131.60,166.18)
+R50 1:Net-(U10-REF)@(171.97,172.20) | 2:SGND@(173.62,172.20)
+R51 1:Net-(U10-REF)@(164.18,169.40) | 2:Net-(C60-Pad1)@(165.82,169.40)
+R52 1:VB12@(164.18,174.80) | 2:Net-(U8A-A)@(165.82,174.80)
+R53 1:Net-(U8A-A)@(168.18,175.40) | 2:Net-(U10-K)@(169.82,175.40)
+R54 1:VO1@(180.97,168.40) | 2:Net-(U11-REF)@(182.62,168.40)
+R55 1:Net-(U11-REF)@(180.97,170.30) | 2:SGND@(182.62,170.30)
+R56 1:VO1@(176.18,175.40) | 2:Net-(U9A-A)@(177.82,175.40)
+R57 1:Net-(U8B-C)@(150.57,165.20) | 2:REF5@(152.22,165.20)
+R58 1:Net-(R41-Pad2)@(187.40,160.76) | 2:VO1@(187.40,154.84)
+R6 1:/Input protection, bulk capacitors, primary 12 V bias/U3_FB@(133.60,167.82) | 2:PGND@(133.60,166.18)
+R7 1:VIN@(123.40,134.78) | 2:Net-(U1-VIN)@(123.40,136.43)
+R8 1:VIN@(121.42,134.40) | 2:Net-(U1-UVLO)@(119.78,134.40)
+R9 1:Net-(U1-UVLO)@(118.33,134.40) | 2:Net-(U1-OVP{slash}OTP)@(116.67,134.40)
+T1 2:SEC_A@(169.70,144.77) | 3:SEC_A@(169.70,141.59) | 4:SEC_B@(169.70,138.41) | 5:SEC_B@(169.70,135.23) | 7:/PSFB controller, full bridge, T1, current sense/HS1@(144.30,132.38) | 8:unconnected-(T1-Pad8)@(144.30,136.19) | 9:/PSFB controller, full bridge, T1, current sense/T1P_B@(144.30,140.00) | 10:unconnected-(T1-Pad10)@(144.30,143.81) | 11:unconnected-(T1-Pad11)@(144.30,147.62)
+T2 1:Net-(D6-common)@(133.52,144.15) | 2:unconnected-(T2-NC-Pad2)@(133.52,146.00) | 3:Net-(D7-common)@(133.52,147.85) | 4:unconnected-(T2-NC-Pad4)@(140.88,147.85) | 5:unconnected-(T2-NC-Pad5)@(140.88,146.00) | 6:unconnected-(T2-NC-Pad6)@(140.88,144.15) | 7:/PSFB controller, full bridge, T1, current sense/T1P_B@(137.20,143.38) | 8:/PSFB controller, full bridge, T1, current sense/HS2@(137.20,148.62)
+U1 1:/PSFB controller, full bridge, T1, current sense/RAMP@(117.62,140.50) | 2:/PSFB controller, full bridge, T1, current sense/COMP@(117.62,141.00) | 3:REF5@(117.62,141.50) | 4:Net-(U1-RT)@(117.62,142.00) | 5:PGND@(117.62,142.50) | 6:Net-(U1-RD1)@(117.62,143.00) | 7:Net-(U1-RD2)@(117.62,143.50) | 8:Net-(U1-RES)@(118.50,144.38) | 9:Net-(U1-SS)@(119.00,144.38) | 10:Net-(U1-SSSR)@(119.50,144.38) | 11:REF5@(120.00,144.38) | 12:/PSFB controller, full bridge, T1, current sense/HS2@(120.50,144.38) | 13:/PSFB controller, full bridge, T1, current sense/HO2@(121.00,144.38) | 14:/PSFB controller, full bridge, T1, current sense/BST2@(121.50,144.38) | 15:SR2@(122.38,143.50) | 16:/PSFB controller, full bridge, T1, current sense/LO2@(122.38,143.00) | 17:/PSFB controller, full bridge, T1, current sense/VCC@(122.38,142.50) | 18:PGND@(122.38,142.00) | 19:/PSFB controller, full bridge, T1, current sense/LO1@(122.38,141.50) | 20:SR1@(122.38,141.00) | 21:/PSFB controller, full bridge, T1, current sense/BST1@(122.38,140.50) | 22:/PSFB controller, full bridge, T1, current sense/HO1@(121.50,139.62) | 23:/PSFB controller, full bridge, T1, current sense/HS1@(121.00,139.62) | 24:Net-(U1-VIN)@(120.50,139.62) | 25:Net-(U1-UVLO)@(120.00,139.62) | 26:Net-(U1-OVP{slash}OTP)@(119.50,139.62) | 27:/PSFB controller, full bridge, T1, current sense/RAMP@(119.00,139.62) | 28:Net-(U1-CS)@(118.50,139.62) | 29:PGND@(120.00,142.00)
+U10 1:Net-(U10-REF)@(168.05,171.54) | 2:Net-(U10-K)@(169.95,171.54) | 3:SGND@(169.00,169.66)
+U11 1:Net-(U11-REF)@(177.05,171.54) | 2:Net-(D12-A)@(178.95,171.54) | 3:SGND@(178.00,169.66)
+U12 1:PGND@(145.45,108.50) | 2:VCC12@(145.54,110.00) | 3:V5P@(145.45,111.50)
+U2 1:Net-(U2-VCAP)@(114.36,119.55) | 2:PGND@(114.36,120.50) | 3:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(114.36,121.45) | 4:VIN@(116.64,121.45) | 5:Net-(Q9-G)@(116.64,120.50) | 6:/Input protection, bulk capacitors, primary 12 V bias/VIN_F@(116.64,119.55)
+U3 1:PGND@(113.35,167.09) | 2:VIN@(113.35,168.37) | 3:Net-(U3-ULVO)@(113.35,169.63) | 4:Net-(U3-RON)@(113.35,170.91) | 5:/Input protection, bulk capacitors, primary 12 V bias/U3_FB@(118.65,170.91) | 6:Net-(U3-VCC)@(118.65,169.63) | 7:Net-(U3-BST)@(118.65,168.37) | 8:/Input protection, bulk capacitors, primary 12 V bias/U3_SW@(118.65,167.09) | 9:PGND@(116.00,169.00)
+U5 1:Net-(U5-INA)@(154.53,156.56) | 2:Net-(U5-INB)@(154.53,157.82) | 3:V5P@(154.53,159.09) | 4:PGND@(154.53,160.37) | 5:PGND@(154.53,161.63) | 6:V5P@(154.53,162.91) | 7:unconnected-(U5-NC-Pad7)@(154.53,164.18) | 8:V5P@(154.53,165.44) | 9:SGND@(159.47,165.44) | 10:Net-(U5-OUTB)@(159.47,164.18) | 11:VB12@(159.47,162.91) | 12:unconnected-(U5-NC-Pad12)@(159.47,161.63) | 13:unconnected-(U5-NC-Pad13)@(159.47,160.37) | 14:SEC_A@(159.47,159.09) | 15:Net-(U5-OUTA)@(159.47,157.82) | 16:Net-(D8-K)@(159.47,156.56)
+U6 1:Net-(U6-INA)@(154.53,114.56) | 2:Net-(U6-INB)@(154.53,115.83) | 3:V5P@(154.53,117.09) | 4:PGND@(154.53,118.36) | 5:PGND@(154.53,119.64) | 6:V5P@(154.53,120.91) | 7:unconnected-(U6-NC-Pad7)@(154.53,122.17) | 8:V5P@(154.53,123.44) | 9:SGND@(159.47,123.44) | 10:Net-(U6-OUTB)@(159.47,122.17) | 11:VB12@(159.47,120.91) | 12:unconnected-(U6-NC-Pad12)@(159.47,119.64) | 13:unconnected-(U6-NC-Pad13)@(159.47,118.36) | 14:SEC_B@(159.47,117.09) | 15:Net-(U6-OUTA)@(159.47,115.83) | 16:Net-(D9-K)@(159.47,114.56)
+U7 1:SGND@(173.95,105.89) | 2:VO1@(173.95,107.17) | 3:Net-(U7-ULVO)@(173.95,108.44) | 4:Net-(U7-RON)@(173.95,109.70) | 5:/Synchronous rectifier, output filter, secondary 12 V bias/U7_FB@(179.25,109.70) | 6:Net-(U7-VCC)@(179.25,108.44) | 7:Net-(U7-BST)@(179.25,107.17) | 8:/Synchronous rectifier, output filter, secondary 12 V bias/U7_SW@(179.25,105.89) | 9:SGND@(176.60,107.80)
+U8 1:Net-(U8A-A)@(160.19,170.03) | 2:Net-(U10-K)@(160.19,168.76) | 3:/PSFB controller, full bridge, T1, current sense/COMP@(153.81,168.76) | 4:Net-(U8B-C)@(153.81,170.03)
+U9 1:Net-(U9A-A)@(160.19,174.44) | 2:Net-(D12-K)@(160.19,173.16) | 3:Net-(U9B-E)@(153.81,173.16) | 4:REF5@(153.81,174.44)
+
+== tracks per net: total length, then layer/width:length (mm)
+VB12                     [S_SIG         ]  112.5  F.Cu/0.2:45.1  In2.Cu/0.2:67.4
+VCC12                    [P_SIG         ]   96.9  B.Cu/0.2:3.4  F.Cu/0.2:17.3  In2.Cu/0.2:76.2
+REF5                     [P_SIG         ]   84.2  B.Cu/0.2:25.4  F.Cu/0.15:0.7  F.Cu/0.2:7.2  In2.Cu/0.2:50.9
+V5P                      [P_SIG         ]   78.7  F.Cu/0.2:36.7  In2.Cu/0.2:42.0
+SR2                      [P_SIG         ]   72.4  B.Cu/0.2:17.2  F.Cu/0.2:3.5  In2.Cu/0.2:51.8
+SR1                      [P_SIG         ]   71.8  B.Cu/0.2:28.3  F.Cu/0.15:1.0  F.Cu/0.2:2.2  In2.Cu/0.2:40.2
+/PSFB controller, full bridge, T1, current sense/COMP [P_SIG         ]   55.5  F.Cu/0.2:2.4  In2.Cu/0.2:53.1
+Net-(U9B-E)              [P_SIG         ]   52.6  F.Cu/0.2:2.0  In2.Cu/0.2:50.6
+/PSFB controller, full bridge, T1, current sense/VCC [P_SIG         ]   51.2  F.Cu/0.2:14.1  F.Cu/0.25:2.0  In2.Cu/0.2:35.1
+/PSFB controller, full bridge, T1, current sense/BST1 [P_SIG         ]   35.7  F.Cu/0.2:7.1  In2.Cu/0.2:28.6
+/PSFB controller, full bridge, T1, current sense/HO1 [P_SIG         ]   35.0  F.Cu/0.2:5.9  In2.Cu/0.2:29.1
+/Synchronous rectifier, output filter, secondary 12 V bias/G6 [S_SIG         ]   32.9  F.Cu/0.2:11.6  In2.Cu/0.2:21.3
+/PSFB controller, full bridge, T1, current sense/HS1 [P_PWR         ]   30.6  F.Cu/0.2:1.5  F.Cu/0.25:0.0  In2.Cu/0.3:29.1
+/Synchronous rectifier, output filter, secondary 12 V bias/G7 [S_SIG         ]   27.6  F.Cu/0.2:6.4  In2.Cu/0.2:21.2
+/PSFB controller, full bridge, T1, current sense/CS_RAW [P_SIG         ]   26.9  B.Cu/0.2:15.1  F.Cu/0.2:11.8
+SEC_B                    [S_PWR         ]   26.4  B.Cu/0.3:6.5  F.Cu/0.3:7.5  F.Cu/0.4:12.4
+/Synchronous rectifier, output filter, secondary 12 V bias/U7_FB [S_SIG         ]   24.0  F.Cu/0.2:18.9  In2.Cu/0.2:5.0
+/Input protection, bulk capacitors, primary 12 V bias/U3_FB [P_SIG         ]   23.9  F.Cu/0.2:7.8  In2.Cu/0.2:16.1
+/Synchronous rectifier, output filter, secondary 12 V bias/G8 [S_SIG         ]   23.4  B.Cu/0.2:17.1  F.Cu/0.2:2.9  In2.Cu/0.2:3.4
+/PSFB controller, full bridge, T1, current sense/BST2 [P_SIG         ]   21.8  F.Cu/0.2:7.5  In2.Cu/0.2:14.3
+VO1                      [S_PWR         ]   21.3  F.Cu/0.3:21.3
+Net-(D12-K)              [S_SIG         ]   21.1  B.Cu/0.2:18.8  F.Cu/0.2:2.4
+/Synchronous rectifier, output filter, secondary 12 V bias/U7_SW [S_SIG         ]   21.0  F.Cu/0.2:10.8  In2.Cu/0.2:10.2
+/PSFB controller, full bridge, T1, current sense/LO2 [P_SIG         ]   20.8  F.Cu/0.15:1.0  F.Cu/0.2:0.9  In2.Cu/0.2:19.0
+/Synchronous rectifier, output filter, secondary 12 V bias/G5 [S_SIG         ]   20.4  F.Cu/0.2:4.4  In2.Cu/0.2:16.0
+Net-(U10-REF)            [S_SIG         ]   19.3  B.Cu/0.2:6.3  F.Cu/0.2:13.0
+Net-(U9A-A)              [S_SIG         ]   19.1  B.Cu/0.2:16.7  F.Cu/0.2:2.4
+SEC_A                    [S_PWR         ]   18.0  B.Cu/0.3:6.8  F.Cu/0.3:11.2
+Net-(U10-K)              [S_SIG         ]   18.0  F.Cu/0.2:13.9  In2.Cu/0.2:4.1
+Net-(R40-Pad2)           [S_SIG         ]   17.1  F.Cu/0.2:3.7  In2.Cu/0.2:13.4
+/Synchronous rectifier, output filter, secondary 12 V bias/CLMP [S_PWR         ]   15.7  F.Cu/0.75:1.4  F.Cu/1.0:2.7  In2.Cu/1.0:11.7
+/PSFB controller, full bridge, T1, current sense/HS2 [P_PWR         ]   15.1  F.Cu/0.2:1.2  F.Cu/0.3:0.9  In2.Cu/0.3:13.1
+/Input protection, bulk capacitors, primary 12 V bias/U3_SW [P_SIG         ]   15.0  F.Cu/0.2:11.3  In2.Cu/0.2:3.6
+Net-(U1-OVP{slash}OTP)   [Default       ]   14.7  B.Cu/0.2:5.7  F.Cu/0.15:0.7  F.Cu/0.154:0.2  F.Cu/0.2:8.1
+Net-(R41-Pad2)           [S_SIG         ]   14.3  F.Cu/0.2:2.4  In2.Cu/0.2:11.9
+/PSFB controller, full bridge, T1, current sense/RAMP [P_SIG         ]   12.8  F.Cu/0.2:8.8  In2.Cu/0.2:4.0
+VIN                      [P_PWR         ]   12.7  B.Cu/0.3:4.5  F.Cu/0.3:8.2
+Net-(U8A-A)              [S_SIG         ]   10.3  F.Cu/0.2:5.6  In2.Cu/0.2:4.7
+/Input protection, bulk capacitors, primary 12 V bias/VIN_F [P_PWR         ]    9.5  B.Cu/0.3:2.9  F.Cu/0.3:3.9  F.Cu/0.601:0.9  F.Cu/0.902:1.7  F.Cu/1.0:0.1
+Net-(D9-K)               [S_SIG         ]    9.4  F.Cu/0.2:9.4
+Net-(D8-K)               [S_SIG         ]    9.3  F.Cu/0.2:9.3
+Net-(U11-REF)            [S_SIG         ]    8.8  B.Cu/0.2:2.3  F.Cu/0.2:6.5
+Net-(U1-SS)              [P_SIG         ]    8.6  F.Cu/0.2:8.6
+Net-(U1-VIN)             [P_SIG         ]    8.3  F.Cu/0.2:8.3
+Net-(U1-RES)             [P_SIG         ]    8.2  F.Cu/0.2:1.7  In2.Cu/0.2:6.6
+Net-(C56-Pad1)           [S_SIG         ]    8.1  F.Cu/0.2:8.1
+Net-(U8B-C)              [P_SIG         ]    7.6  F.Cu/0.2:2.0  In2.Cu/0.2:5.6
+Net-(U3-ULVO)            [P_SIG         ]    7.5  F.Cu/0.2:7.5
+Net-(U7-ULVO)            [S_SIG         ]    7.2  F.Cu/0.2:7.2
+/PSFB controller, full bridge, T1, current sense/LO1 [P_SIG         ]    7.2  F.Cu/0.2:4.3  In2.Cu/0.2:2.9
+Net-(Q3-G)               [P_SIG         ]    7.1  F.Cu/0.2:7.1
+Net-(C15-Pad1)           [P_SIG         ]    6.9  F.Cu/0.2:6.9
+Net-(U1-RT)              [P_SIG         ]    6.9  F.Cu/0.15:0.9  F.Cu/0.2:1.0  In2.Cu/0.2:5.0
+/Synchronous rectifier, output filter, secondary 12 V bias/SNB_B [S_PWR         ]    6.9  B.Cu/1.0:4.0  F.Cu/0.75:0.2  F.Cu/1.0:2.7
+Net-(U1-UVLO)            [P_SIG         ]    6.8  F.Cu/0.2:6.8
+Net-(D7-common)          [P_SIG         ]    6.6  F.Cu/0.2:6.6
+Net-(U3-VCC)             [P_SIG         ]    6.6  F.Cu/0.2:6.6
+Net-(D12-A)              [S_SIG         ]    6.1  F.Cu/0.2:6.1
+Net-(D6-common)          [P_SIG         ]    6.1  F.Cu/0.2:6.1
+Net-(U1-CS)              [P_SIG         ]    5.9  F.Cu/0.2:5.9
+Net-(U1-RD1)             [P_SIG         ]    5.8  F.Cu/0.15:1.8  F.Cu/0.2:3.9
+Net-(Q1-G)               [P_SIG         ]    5.6  F.Cu/0.2:5.6
+PGND                     [P_GND         ]    5.5  F.Cu/0.25:2.2  F.Cu/0.3:3.2
+Net-(Q2-G)               [P_SIG         ]    5.4  F.Cu/0.2:5.4
+Net-(U1-RD2)             [P_SIG         ]    5.4  F.Cu/0.15:2.0  F.Cu/0.2:3.3
+Net-(U5-OUTA)            [S_SIG         ]    4.8  F.Cu/0.2:4.8
+Net-(U7-VCC)             [S_SIG         ]    4.5  F.Cu/0.2:4.5
+Net-(Q4-G)               [P_SIG         ]    4.5  F.Cu/0.2:4.5
+Net-(U5-OUTB)            [S_SIG         ]    4.3  F.Cu/0.2:4.3
+Net-(U3-BST)             [P_SIG         ]    4.3  F.Cu/0.2:4.3
+Net-(U7-BST)             [S_SIG         ]    4.2  F.Cu/0.2:4.2
+Net-(U1-SSSR)            [P_SIG         ]    4.1  F.Cu/0.15:0.2  F.Cu/0.2:3.8
+Net-(U6-OUTB)            [S_SIG         ]    3.8  F.Cu/0.2:3.8
+Net-(Q9-G)               [P_SIG         ]    3.8  F.Cu/0.2:3.8
+Net-(U3-RON)             [P_SIG         ]    3.8  F.Cu/0.2:3.8
+Net-(U6-OUTA)            [S_SIG         ]    3.7  F.Cu/0.2:3.7
+/PSFB controller, full bridge, T1, current sense/HO2 [P_SIG         ]    3.2  F.Cu/0.15:1.0  F.Cu/0.2:2.2
+/Synchronous rectifier, output filter, secondary 12 V bias/SNB_A [S_PWR         ]    3.2  F.Cu/1.0:3.2
+Net-(U7-RON)             [S_SIG         ]    2.7  F.Cu/0.2:2.7
+Net-(U6-INB)             [P_SIG         ]    2.6  F.Cu/0.2:2.6
+Net-(U5-INB)             [P_SIG         ]    2.6  F.Cu/0.2:2.6
+Net-(R48-Pad2)           [S_SIG         ]    2.6  F.Cu/0.2:2.6
+Net-(C60-Pad1)           [S_SIG         ]    2.5  F.Cu/0.2:2.5
+Net-(U6-INA)             [P_SIG         ]    2.4  F.Cu/0.2:2.4
+Net-(U5-INA)             [P_SIG         ]    2.4  F.Cu/0.2:2.4
+Net-(U2-VCAP)            [P_SIG         ]    1.9  F.Cu/0.2:1.9
+SGND                     [S_GND         ]    1.3  F.Cu/0.3:1.3
+
+== vias: (net, pad, drill) count
+('/Input protection, bulk capacitors, primary 12 V bias/U3_FB', 0.45, 0.2) 3
+('/Input protection, bulk capacitors, primary 12 V bias/U3_SW', 0.45, 0.2) 2
+('/Input protection, bulk capacitors, primary 12 V bias/VIN_F', 0.45, 0.2) 2
+('/Input protection, bulk capacitors, primary 12 V bias/VIN_F', 0.6, 0.3) 7
+('/Input protection, bulk capacitors, primary 12 V bias/VIN_RAW', 0.6, 0.3) 6
+('/PSFB controller, full bridge, T1, current sense/BST1', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/BST2', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/COMP', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/CS_RAW', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/HO1', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/HS1', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/HS1', 0.6, 0.3) 3
+('/PSFB controller, full bridge, T1, current sense/HS2', 0.45, 0.2) 3
+('/PSFB controller, full bridge, T1, current sense/HS2', 0.6, 0.3) 1
+('/PSFB controller, full bridge, T1, current sense/LO1', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/LO2', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/RAMP', 0.45, 0.2) 2
+('/PSFB controller, full bridge, T1, current sense/T1P_B', 0.6, 0.3) 10
+('/PSFB controller, full bridge, T1, current sense/VCC', 0.45, 0.2) 4
+('/Synchronous rectifier, output filter, secondary 12 V bias/CLMP', 0.6, 0.3) 3
+('/Synchronous rectifier, output filter, secondary 12 V bias/G5', 0.45, 0.2) 2
+('/Synchronous rectifier, output filter, secondary 12 V bias/G6', 0.45, 0.2) 3
+('/Synchronous rectifier, output filter, secondary 12 V bias/G7', 0.45, 0.2) 2
+('/Synchronous rectifier, output filter, secondary 12 V bias/G8', 0.45, 0.2) 3
+('/Synchronous rectifier, output filter, secondary 12 V bias/SNB_B', 0.6, 0.3) 2
+('/Synchronous rectifier, output filter, secondary 12 V bias/U7_FB', 0.45, 0.2) 2
+('/Synchronous rectifier, output filter, secondary 12 V bias/U7_SW', 0.45, 0.2) 2
+('/Synchronous rectifier, output filter, secondary 12 V bias/VRECT', 0.6, 0.3) 56
+('Net-(D12-K)', 0.45, 0.2) 2
+('Net-(R40-Pad2)', 0.45, 0.2) 2
+('Net-(R41-Pad2)', 0.45, 0.2) 2
+('Net-(U1-OVP{slash}OTP)', 0.45, 0.2) 2
+('Net-(U1-RES)', 0.45, 0.2) 2
+('Net-(U1-RT)', 0.45, 0.2) 2
+('Net-(U10-K)', 0.45, 0.2) 2
+('Net-(U10-REF)', 0.45, 0.2) 2
+('Net-(U11-REF)', 0.45, 0.2) 2
+('Net-(U8A-A)', 0.45, 0.2) 2
+('Net-(U8B-C)', 0.45, 0.2) 2
+('Net-(U9A-A)', 0.45, 0.2) 2
+('Net-(U9B-E)', 0.45, 0.2) 2
+('PGND', 0.45, 0.2) 318
+('PGND', 0.6, 0.3) 45
+('REF5', 0.45, 0.2) 6
+('SEC_A', 0.45, 0.2) 2
+('SEC_A', 0.6, 0.3) 19
+('SEC_B', 0.45, 0.2) 2
+('SEC_B', 0.6, 0.3) 26
+('SGND', 0.45, 0.2) 271
+('SGND', 0.6, 0.3) 14
+('SR1', 0.45, 0.2) 4
+('SR2', 0.45, 0.2) 4
+('V5P', 0.45, 0.2) 2
+('VB12', 0.45, 0.2) 5
+('VCC12', 0.45, 0.2) 5
+('VIN', 0.45, 0.2) 6
+('VIN', 0.6, 0.3) 115
+('VO1', 0.45, 0.2) 13
+('VO1', 0.6, 0.3) 52
+('VOUT', 0.6, 0.3) 64
+
+== zones: net layers priority rule_area filled_mm2
+PGND             F.Cu                         prio3 rule=0 filled=53.3
+/Input protection, bulk capacitors, primary 12 V bias/VIN_RAW F.Cu                         prio5 rule=0 filled=52.2
+/PSFB controller, full bridge, T1, current sense/HS2 F.Cu                         prio6 rule=0 filled=37.8
+VO1              F.Cu                         prio4 rule=0 filled=35.2
+VIN              F.Cu                         prio4 rule=0 filled=85.2
+/Input protection, bulk capacitors, primary 12 V bias/VIN_F F.Cu                         prio5 rule=0 filled=58.3
+/PSFB controller, full bridge, T1, current sense/HS1 F.Cu                         prio6 rule=0 filled=88.5
+SEC_A            F.Cu                         prio6 rule=0 filled=115.5
+SGND             F.Cu                         prio3 rule=0 filled=15.4
+/Synchronous rectifier, output filter, secondary 12 V bias/VRECT F.Cu                         prio6 rule=0 filled=243.2
+SGND             F.Cu                         prio3 rule=0 filled=7.7
+VIN              F.Cu                         prio5 rule=0 filled=146.7
+PGND             F.Cu                         prio3 rule=0 filled=92.1
+VO1              F.Cu                         prio4 rule=0 filled=212.9
+VOUT             F.Cu                         prio4 rule=0 filled=245.7
+PGND             F.Cu                         prio0 rule=0 filled=2434.3
+VIN              F.Cu                         prio4 rule=0 filled=232.9
+/PSFB controller, full bridge, T1, current sense/T1P_B F.Cu                         prio6 rule=0 filled=50.9
+SGND             F.Cu                         prio0 rule=0 filled=2373.6
+SEC_B            F.Cu                         prio6 rule=0 filled=127.3
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+VOUT             B.Cu                         prio4 rule=0 filled=246.3
+/Input protection, bulk capacitors, primary 12 V bias/VIN_RAW B.Cu                         prio5 rule=0 filled=51.7
+VIN              B.Cu                         prio4 rule=0 filled=234.1
+/Synchronous rectifier, output filter, secondary 12 V bias/VRECT B.Cu                         prio6 rule=0 filled=242.5
+/PSFB controller, full bridge, T1, current sense/T1P_B B.Cu                         prio6 rule=0 filled=49.2
+/Input protection, bulk capacitors, primary 12 V bias/VIN_F B.Cu                         prio5 rule=0 filled=60.5
+PGND             B.Cu                         prio3 rule=0 filled=54.7
+PGND             B.Cu                         prio3 rule=0 filled=91.6
+SEC_B            B.Cu                         prio6 rule=0 filled=124.5
+VIN              B.Cu                         prio4 rule=0 filled=86.2
+SGND             B.Cu                         prio3 rule=0 filled=15.4
+SGND             B.Cu                         prio3 rule=0 filled=7.8
+SEC_A            B.Cu                         prio6 rule=0 filled=116.8
+SGND             B.Cu                         prio0 rule=0 filled=2956.1
+VO1              B.Cu                         prio4 rule=0 filled=212.9
+/PSFB controller, full bridge, T1, current sense/HS1 B.Cu                         prio6 rule=0 filled=88.7
+PGND             B.Cu                         prio0 rule=0 filled=2968.2
+/PSFB controller, full bridge, T1, current sense/HS2 B.Cu                         prio6 rule=0 filled=38.1
+VIN              B.Cu                         prio5 rule=0 filled=146.7
+SGND             In1.Cu                       prio0 rule=0 filled=3739.9
+PGND             In1.Cu                       prio0 rule=0 filled=3859.6
+VO1              In2.Cu                       prio0 rule=0 filled=3163.9
+VIN              In2.Cu                       prio0 rule=0 filled=2670.1

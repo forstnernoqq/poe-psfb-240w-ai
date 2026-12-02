@@ -1,0 +1,14 @@
+# generator working folders (recreated by the scripts)
+pcb/scratch/
+pcb/route_job/
+# KiCad local/user state and backups
+*.kicad_prl
+*-backups/
+~*.lck
+*.lck
+fp-info-cache
+# Python
+__pycache__/
+*.pyc
+# downloaded datasheets (vendor copyright)
+research/datasheets/

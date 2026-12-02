@@ -1,0 +1,79 @@
+(version 1)
+# JLCPCB multilayer (4/6 layers), 1 oz outer / 0.5 oz inner copper.
+# Source: jlcpcb.com/capabilities/pcb-capabilities (checked 2026-11-19). These are JLC's limits, not design targets:
+# design with the margins in reference_jlcpcb.md and set Board Setup -> Constraints as listed there
+# (silk-to-pad, text height/thickness and the mask web live there: a silk_clearance rule here also flags silk-to-silk).
+# Append project rules (net-class keep-aways etc.) below. Hand this file only to the final board, not to the router copy.
+
+(rule "JLC min track width"
+	(constraint track_width (min 0.15mm)))
+# (no unconditional clearance rule: it would override the net-class clearances; the board minimum 0.15 mm is
+#  set in Board Setup -> Constraints)
+(rule "JLC SMD pad to pad"
+	(constraint clearance (min 0.15mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+(rule "JLC via hole (0.15 costs extra)"
+	(constraint hole_size (min 0.2mm))
+	(condition "A.Type == 'Via'"))
+(rule "JLC via diameter (below 0.45 costs extra)"
+	(constraint via_diameter (min 0.45mm)))
+(rule "JLC via annular ring"
+	(constraint annular_width (min 0.075mm))
+	(condition "A.Type == 'Via'"))
+(rule "JLC PTH annular ring (0.20 recommended)"
+	(constraint annular_width (min 0.15mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+(rule "JLC via hole to hole"
+	(constraint hole_to_hole (min 0.2mm)))
+(rule "JLC pad hole to pad hole"
+	(constraint hole_to_hole (min 0.45mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+(rule "JLC hole to copper"
+	(constraint hole_clearance (min 0.2mm)))
+(rule "JLC PTH to track (0.35 recommended)"
+	(constraint hole_clearance (min 0.28mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'"))
+(rule "JLC inner layer PTH pad to copper"
+	(layer inner)
+	(constraint clearance (min 0.3mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+(rule "JLC min NPTH"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+(rule "JLC copper to routed edge"
+	(constraint edge_clearance (min 0.2mm)))
+
+# ---------------------------------------------------------------------------------------------
+# 48V_Supply2 project rules. 2 oz outer copper: JLC track/space 0.15 mm (set above).
+# Net classes P_* (primary) and S_* (secondary) are assigned by net name in pcb.kicad_pro.
+# ---------------------------------------------------------------------------------------------
+(rule "Power copper to other power / ground copper 0.3 mm"
+	(constraint clearance (min 0.3mm))
+	(condition "(A.NetClass == 'P_PWR' || A.NetClass == 'S_PWR') && (B.NetClass == 'P_PWR' || B.NetClass == 'S_PWR' || B.NetClass == 'P_GND' || B.NetClass == 'S_GND') && !A.intersectsArea('U1_FANOUT') && !A.insideCourtyard('U2') && !(A.NetName == '*SNB_*' || B.NetName == '*SNB_*')"))
+(rule "Power copper to board edge"
+	(constraint edge_clearance (min 0.5mm))
+	(condition "A.NetClass == 'P_PWR' || A.NetClass == 'S_PWR'"))
+# later rules win: switching keep-away after the power rule, the isolation rules last
+# LM5046 0.5 mm-pitch fan-out: JLC 2 oz minimum spacing between signal / ground copper inside the fan-out area
+(rule "U1 fan-out 0.15 mm"
+	(constraint clearance (min 0.15mm))
+	(condition "A.intersectsArea('U1_FANOUT') && B.intersectsArea('U1_FANOUT') && (A.NetClass == 'P_SIG' || A.NetClass == 'P_GND') && (B.NetClass == 'P_SIG' || B.NetClass == 'P_GND')"))
+# Secondary switch nodes (up to ~117 V at the clamp level): IPC-2221 B4 (external, coated) 101-150 V -> 0.4 mm, except
+# to their own gate drive (gate / driver output / bootstrap, <= 15 V apart) and between T1's own pins.
+(rule "Secondary switch nodes 0.4 mm (SEC_A / SEC_B / VRECT / CLMP)"
+	(constraint clearance (min 0.4mm))
+	(condition "(A.NetName == 'SEC_A' || A.NetName == 'SEC_B' || A.NetName == '*VRECT' || A.NetName == '*CLMP') && !(B.NetName == '*/G5' || B.NetName == '*/G6' || B.NetName == '*/G7' || B.NetName == '*/G8' || B.NetName == '*OUTA*' || B.NetName == '*OUTB*' || B.NetName == '*D8-K*' || B.NetName == '*D9-K*' || B.NetName == '*SNB_*') && !A.insideCourtyard('T1')"))
+# Primary switch nodes (0-32 V): voltage needs only the class value; 0.4 mm is a noise keep-away from the controller's
+# sensitive nets (not from the gate drive, which belongs next to its node).
+(rule "Primary switch nodes 0.4 mm from sensitive nets"
+	(constraint clearance (min 0.4mm))
+	(condition "(A.NetName == '*HS1' || A.NetName == '*HS2' || A.NetName == '*T1P_B') && (B.NetName == '*CS*' || B.NetName == '*RAMP' || B.NetName == '*COMP' || B.NetName == 'REF5' || B.NetName == '*U1-RT*' || B.NetName == '*U1-RD*' || B.NetName == '*U1-SS*' || B.NetName == '*U1-RES*' || B.NetName == '*UVLO*' || B.NetName == '*OVP*' || B.NetName == '*_FB') && !A.intersectsArea('U1_FANOUT')"))
+(rule "ISOLATION clearance primary-secondary 3.0 mm"
+	(constraint clearance (min 3.0mm))
+	(condition "A.NetClass == 'P_*' && B.NetClass == 'S_*'"))
+(rule "ISOLATION creepage primary-secondary 3.0 mm"
+	(constraint creepage (min 3.0mm))
+	(condition "A.NetClass == 'P_*' && B.NetClass == 'S_*'"))
+(rule "ISOLATION hole clearance primary-secondary"
+	(constraint hole_clearance (min 3.0mm))
+	(condition "A.NetClass == 'P_*' && B.NetClass == 'S_*'"))
